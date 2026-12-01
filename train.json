@@ -1,0 +1,51 @@
+[
+  {
+    "video": "aacc10242c434199b778f50ef26363.mp4",
+    "events": [
+      {
+        "type": "take_on",
+        "timestamp": 1.0
+      },
+      {
+        "type": "pass",
+        "timestamp": 2.68
+      },
+      {
+        "type": "pass_received",
+        "timestamp": 3.96
+      },
+      {
+        "type": "pass",
+        "timestamp": 4.6
+      },
+      {
+        "type": "pass_received",
+        "timestamp": 5.4
+      },
+      {
+        "type": "pass",
+        "timestamp": 7.12
+      },
+      {
+        "type": "pass",
+        "timestamp": 17.92
+      },
+      {
+        "type": "pass_received",
+        "timestamp": 19.56
+      },
+      {
+        "type": "tackle",
+        "timestamp": 23.8
+      },
+      {
+        "type": "tackle",
+        "timestamp": 24.36
+      },
+      {
+        "type": "tackle",
+        "timestamp": 28.84
+      }
+    ]
+  }
+]

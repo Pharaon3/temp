@@ -1,0 +1,15 @@
+python events.py train \
+    --manifest train.json \
+    --epochs 50 \
+    --batch 2 \
+    --fps 10 \
+    --size 224 \
+    --length 32 \
+    --output model.pt
+    
+    
+    python events.py infer \
+    --video "aacc10242c434199b778f50ef26363.mp4" \
+    --checkpoint model.pt \
+    --threshold 0.5 \
+    --output predictions.json
